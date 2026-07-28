@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-test",
+  "private": true,
+  "version": "1.0.0",
+  "description": "EC注文・入金管理 GASプロジェクト",
+  "scripts": {
+    "login": "clasp login",
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "open": "clasp open",
+    "watch": "clasp push --watch"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  }
+}
